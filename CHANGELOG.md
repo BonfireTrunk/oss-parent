@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [2.2.2] - 2026-12-02
+
+### Changed
+
+- Mockito 5.24.0 to 5.25.0, Logback 1.6.7 to 1.6.8, versions-maven-plugin 2.25.2 to 2.25.3 and spotless-maven-plugin 3.11.0 to 3.12.0.
+- The parent repository’s wrapper now downloads Maven 3.10.2, up from 3.10.1.
+
+### Notes
+
+- A child that runs `spotless:apply` may see files reformatted by Spotless 3.12.0.
+
 ## [2.2.1] - 2026-11-17
 
 ### Changed
